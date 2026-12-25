@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Elysia Elle//Invitation//EN
+BEGIN:VEVENT
+UID:reception-elysia-elle-20270102@invitation
+DTSTAMP:20261225T010000Z
+DTSTART:20270102T091500Z
+SUMMARY:Elysia Elle’s Baptism Reception
+LOCATION:Vikings Eastwood\, 2nd Floor\, Eastwood Mall\, Bagumbayan\, Quezon City
+END:VEVENT
+END:VCALENDAR

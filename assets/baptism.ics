@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Elysia Elle//Invitation//EN
+BEGIN:VEVENT
+UID:baptism-elysia-elle-20270102@invitation
+DTSTAMP:20261225T010000Z
+DTSTART:20270102T070000Z
+SUMMARY:Elysia Elle’s Baptism
+LOCATION:The Immaculate Conception Cathedral of Cubao\, 40 Lantana\, Cubao\, Quezon City
+END:VEVENT
+END:VCALENDAR
